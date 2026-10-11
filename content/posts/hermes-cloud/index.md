@@ -117,7 +117,7 @@ categories = ['ai相关']
 
 ## 视频链接
 
-视频演示，请前往[链接]()。
+视频演示，请前往[链接](https://youtu.be/6qX6tciUXVs)。
 
 ---
 
