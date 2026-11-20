@@ -14,7 +14,3 @@ hideMeta = true
   </div>
   <img src="/images/me.jpg" alt="我的照片" style="width:130px; border-radius:50%; margin-left:30px;" />
 </div>
-
-## 工作经历
-- 2020-2023 深圳腾讯科技 后端服务器开发
-- 2023-至今 独立开发
